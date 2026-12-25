@@ -1,21 +1,21 @@
 [mod]
-id = "modtemplate"
-name = "Mod Template"
-group = "com.example"
+id = "simpler_login"
+name = "Simpler Login"
+group = "io.github.fareskingtube"
 version = "0.1.0"
-channel_tag = "-alpha.2"
-description = "Example Description"
-authors = ["AuthorName", "AnotherAuthorName"]
-contributors = ["ContributorName", "AnotherContributorName"]
-inception_year = "2025"
+channel_tag = "-alpha"
+description = "A login mod for all version and loaders"
+authors = ["Fareskingtube"]
+contributors = []
+inception_year = "2026"
 license.name = "MIT"
 license.url = "https://opensource.org/licenses/MIT"
 license.dist = "repo"
+sources_url = "https://github.com/Fareskingtube/simpler-login"
+homepage_url = "https://github.com/Fareskingtube/simpler-login"
+issues_url = "https://github.com/Fareskingtube/simpler-login/issues"
+discord_url = ""
 environment = "client_and_server"
-sources_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-homepage_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-issues_url = "https://github.com/rotgruengelb/stonecutter-mod-template/issues"
-discord_url = "https://discord.gg/aunYJB4wz9"
 dev_jvm_args = [
 	"-XX:+IgnoreUnrecognizedVMOptions",
 	"-XX:+UseZGC",
@@ -35,14 +35,9 @@ dev_jvm_args_mixin_debug = [
 	"-Dmixin.debug=true",
 	"-Dmixin.debug.export=true"
 ]
-
 [[mod.pom.developers]]
-id = "authorname"
-name = "AuthorName"
-url = "https://github.com/ghost"
-[[mod.pom.developers]]
-id = "anotherauthorname"
-name = "AnotherAuthorName"
+id = "fareskingtube"
+name = "Fareskingtube"
 url = "https://github.com/ghost"
 
 [fabric]
